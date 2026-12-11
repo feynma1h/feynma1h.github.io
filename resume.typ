@@ -119,7 +119,7 @@
 - Utilised Supabase, GCP Cloud Run & GitHub Pages to host the full stack under *\$30/month* with scale-to-zero, serving warm searches in *120ms*.
 
 #v(0.648em)
-#entry("The Good Guest", [#link("https://thegoodguest.web.app")[site], #link("https://github.com/feynma1h/thegoodguest")[code]], [Jan – Aug 2026])
+#entry("Draper", [#link("https://thegoodguest.web.app")[site], #link("https://github.com/feynma1h/thegoodguest")[code]], [Jan – Aug 2026])
 - Designed & developed a product spanning an *iOS capture app*, *GCP backend* & *3D web viewer*, letting users scan a room & redesign it over chat.
 - Built capture flow in *SwiftUI* & *ARKit* with *RoomPlan* for room geometry, uploading the LiDAR scans to Google Cloud Storage in the background.
 - Utilised Meta's *SAM 3* & *SAM 3D Objects* for detecting & rebuilding furniture in 3D such as sofas, beds & tables in FastAPI on Cloud Run L4 GPUs.
